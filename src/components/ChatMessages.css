@@ -1,0 +1,25 @@
+.user-style{
+            display: flex;
+            justify-content: end;
+            align-items: center;
+            margin-bottom: 20px;
+}
+.robot-style{
+            display: flex;
+            align-items: center;
+}
+.message-text-style{
+            background-color: rgb(238, 238, 238);
+            padding: 15px 20px;
+            margin-right: 10px;
+            margin-left: 10px;
+            border-radius: 10px;
+}
+.img-style{
+            width: 45px;
+}
+        
+.loading-spinner{
+            height: 40px;
+            margin: -15px;
+}
